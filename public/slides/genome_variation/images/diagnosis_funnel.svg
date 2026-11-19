@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500">
+<rect width="960" height="500" fill="#111111"/>
+<polygon points="140,40 820,40 770,112 190,112" fill="#444444" opacity="0.80"/>
+<polygon points="140,40 820,40 770,112 190,112" fill="none" stroke="#111111" stroke-width="1.5" opacity="0.4"/>
+<text x="806" y="83" text-anchor="end" font-size="20" fill="#ffffff" font-weight="700" font-style="normal" font-family="Arial,sans-serif">~20,000</text>
+<text x="466" y="71" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600" font-style="normal" font-family="Arial,sans-serif">All variants</text>
+<text x="466" y="90" text-anchor="middle" font-size="14" fill="#ffffff" font-weight="normal" font-style="normal" font-family="Arial,sans-serif">Whole exome sequencing</text>
+<polygon points="190,118 770,118 720,190 240,190" fill="#0072B2" opacity="0.80"/>
+<polygon points="190,118 770,118 720,190 240,190" fill="none" stroke="#111111" stroke-width="1.5" opacity="0.4"/>
+<text x="756" y="161" text-anchor="end" font-size="20" fill="#ffffff" font-weight="700" font-style="normal" font-family="Arial,sans-serif">~200</text>
+<text x="466" y="149" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600" font-style="normal" font-family="Arial,sans-serif">Frequency filter</text>
+<text x="466" y="168" text-anchor="middle" font-size="14" fill="#ffffff" font-weight="normal" font-style="normal" font-family="Arial,sans-serif">MAF > 0.1% removed</text>
+<polygon points="240,196 720,196 670,268 290,268" fill="#009E73" opacity="0.80"/>
+<polygon points="240,196 720,196 670,268 290,268" fill="none" stroke="#111111" stroke-width="1.5" opacity="0.4"/>
+<text x="706" y="239" text-anchor="end" font-size="20" fill="#ffffff" font-weight="700" font-style="normal" font-family="Arial,sans-serif">~20</text>
+<text x="466" y="227" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600" font-style="normal" font-family="Arial,sans-serif">Functional filter</text>
+<text x="466" y="246" text-anchor="middle" font-size="14" fill="#ffffff" font-weight="normal" font-style="normal" font-family="Arial,sans-serif">LoF + missense in disease genes</text>
+<polygon points="290,274 670,274 620,346 340,346" fill="#E69F00" opacity="0.80"/>
+<polygon points="290,274 670,274 620,346 340,346" fill="none" stroke="#111111" stroke-width="1.5" opacity="0.4"/>
+<text x="656" y="317" text-anchor="end" font-size="20" fill="#ffffff" font-weight="700" font-style="normal" font-family="Arial,sans-serif">2–5</text>
+<text x="466" y="305" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600" font-style="normal" font-family="Arial,sans-serif">Inheritance filter</text>
+<text x="466" y="324" text-anchor="middle" font-size="14" fill="#ffffff" font-weight="normal" font-style="normal" font-family="Arial,sans-serif">De novo / recessive check</text>
+<polygon points="340,352 620,352 570,424 390,424" fill="#D55E00" opacity="0.80"/>
+<polygon points="340,352 620,352 570,424 390,424" fill="none" stroke="#111111" stroke-width="1.5" opacity="0.4"/>
+<text x="606" y="395" text-anchor="end" font-size="20" fill="#ffffff" font-weight="700" font-style="normal" font-family="Arial,sans-serif">1</text>
+<text x="466" y="383" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="600" font-style="normal" font-family="Arial,sans-serif">Gene–disease match</text>
+<text x="466" y="402" text-anchor="middle" font-size="14" fill="#ffffff" font-weight="normal" font-style="normal" font-family="Arial,sans-serif">OMIM / ClinVar</text>
+<line x1="480" y1="430" x2="480" y2="448" stroke="#D55E00" stroke-width="2"/>
+<polygon points="480,456 474,448 486,448" fill="#D55E00"/>
+<rect x="320" y="450" width="320" height="60" rx="6" fill="#D55E00" opacity="0.15" stroke="#D55E00" stroke-width="1.5"/>
+<text x="480" y="474" text-anchor="middle" font-size="16" fill="#D55E00" font-weight="700" font-style="normal" font-family="Arial,sans-serif">Diagnosis</text>
+<text x="480" y="496" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="normal" font-style="normal" font-family="Arial,sans-serif">De novo missense in SCN1A → Dravet syndrome</text>
+</svg>

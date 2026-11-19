@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<rect x="0" y="0" width="960" height="540" fill="#111111" rx="0"/>
+<text x="480.0" y="28" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="bold">Shotgun Sequencing</text>
+<text x="480.0" y="50" text-anchor="middle" font-size="11" fill="#888888" font-weight="normal">Fragment DNA into millions of short pieces, sequence each, then align back to a reference genome</text>
+<rect x="60" y="65" width="240" height="390" rx="6" fill="#1c1c1c" opacity="1"/>
+<text x="180" y="86" text-anchor="middle" font-size="12" fill="#0072B2" font-weight="bold">1. Fragment DNA</text>
+<rect x="70" y="110" width="30" height="16" rx="1" fill="#0072B2" opacity="0.9"/>
+<rect x="100" y="110" width="30" height="16" rx="1" fill="#E69F00" opacity="0.9"/>
+<rect x="130" y="110" width="30" height="16" rx="1" fill="#009E73" opacity="0.9"/>
+<rect x="160" y="110" width="30" height="16" rx="1" fill="#D55E00" opacity="0.9"/>
+<rect x="190" y="110" width="30" height="16" rx="1" fill="#56B4E9" opacity="0.9"/>
+<rect x="220" y="110" width="30" height="16" rx="1" fill="#0072B2" opacity="0.9"/>
+<rect x="250" y="110" width="30" height="16" rx="1" fill="#E69F00" opacity="0.9"/>
+<text x="180" y="142" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal">Genomic DNA</text>
+<line x1="180" y1="150" x2="180" y2="180" stroke="#888888" stroke-width="1.5"/>
+<polygon points="180,184 175,176 185,176" fill="#888888"/>
+<text x="196" y="170" text-anchor="start" font-size="9" fill="#888888" font-weight="normal">shear</text>
+<rect x="75" y="220" width="90" height="12" rx="2" fill="#0072B2" opacity="0.75"/>
+<rect x="100" y="248" width="85" height="12" rx="2" fill="#009E73" opacity="0.75"/>
+<rect x="135" y="276" width="80" height="12" rx="2" fill="#E69F00" opacity="0.75"/>
+<rect x="80" y="304" width="95" height="12" rx="2" fill="#D55E00" opacity="0.75"/>
+<rect x="120" y="332" width="75" height="12" rx="2" fill="#56B4E9" opacity="0.75"/>
+<rect x="90" y="360" width="88" height="12" rx="2" fill="#0072B2" opacity="0.75"/>
+<rect x="380" y="65" width="240" height="390" rx="6" fill="#1c1c1c" opacity="1"/>
+<text x="500" y="86" text-anchor="middle" font-size="12" fill="#009E73" font-weight="bold">2. Sequence reads</text>
+<rect x="490" y="110" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="395" y="110" width="95" height="14" rx="2" fill="#0072B2" opacity="0.7"/>
+<polygon points="490,117 484,112 484,122" fill="#0072B2" opacity="0.70"/>
+<rect x="505" y="136" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="410" y="136" width="95" height="14" rx="2" fill="#009E73" opacity="0.7"/>
+<polygon points="505,143 499,138 499,148" fill="#009E73" opacity="0.70"/>
+<rect x="485" y="162" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="390" y="162" width="95" height="14" rx="2" fill="#E69F00" opacity="0.7"/>
+<polygon points="485,169 479,164 479,174" fill="#E69F00" opacity="0.70"/>
+<rect x="520" y="188" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="425" y="188" width="95" height="14" rx="2" fill="#D55E00" opacity="0.7"/>
+<polygon points="520,195 514,190 514,200" fill="#D55E00" opacity="0.70"/>
+<rect x="495" y="214" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="400" y="214" width="95" height="14" rx="2" fill="#56B4E9" opacity="0.7"/>
+<polygon points="495,221 489,216 489,226" fill="#56B4E9" opacity="0.70"/>
+<rect x="510" y="240" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="415" y="240" width="95" height="14" rx="2" fill="#0072B2" opacity="0.7"/>
+<polygon points="510,247 504,242 504,252" fill="#0072B2" opacity="0.70"/>
+<rect x="490" y="266" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="395" y="266" width="95" height="14" rx="2" fill="#009E73" opacity="0.7"/>
+<polygon points="490,273 484,268 484,278" fill="#009E73" opacity="0.70"/>
+<rect x="525" y="292" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="430" y="292" width="95" height="14" rx="2" fill="#E69F00" opacity="0.7"/>
+<polygon points="525,299 519,294 519,304" fill="#E69F00" opacity="0.70"/>
+<rect x="500" y="318" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="405" y="318" width="95" height="14" rx="2" fill="#D55E00" opacity="0.7"/>
+<polygon points="500,325 494,320 494,330" fill="#D55E00" opacity="0.70"/>
+<rect x="515" y="344" width="60" height="14" rx="2" fill="#333333" opacity="0.5"/>
+<rect x="420" y="344" width="95" height="14" rx="2" fill="#56B4E9" opacity="0.7"/>
+<polygon points="515,351 509,346 509,356" fill="#56B4E9" opacity="0.70"/>
+<text x="395" y="108" text-anchor="start" font-size="10" fill="#888888" font-weight="normal">5'</text>
+<rect x="395" y="370" width="40" height="10" rx="2" fill="#009E73" opacity="0.7"/>
+<text x="440" y="379" text-anchor="start" font-size="9" fill="#888888" font-weight="normal">read (~150 bp)</text>
+<rect x="395" y="386" width="25" height="10" rx="2" fill="#333333" opacity="0.5"/>
+<text x="425" y="395" text-anchor="start" font-size="9" fill="#888888" font-weight="normal">unsequenced</text>
+<line x1="310" y1="262" x2="364" y2="262" stroke="#888888" stroke-width="2"/>
+<polygon points="368,262 360,257 360,267" fill="#888888"/>
+<line x1="630" y1="262" x2="684" y2="262" stroke="#888888" stroke-width="2"/>
+<polygon points="688,262 680,257 680,267" fill="#888888"/>
+<rect x="700" y="65" width="240" height="390" rx="6" fill="#1c1c1c" opacity="1"/>
+<text x="820" y="86" text-anchor="middle" font-size="12" fill="#E69F00" font-weight="bold">3. Align to reference</text>
+<rect x="715" y="118" width="210" height="16" rx="2" fill="#ffffff" opacity="0.18"/>
+<text x="820" y="129" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal">reference genome</text>
+<line x1="808" y1="118" x2="808" y2="237" stroke="#E69F00" stroke-width="1.5" stroke-dasharray="3,3"/>
+<text x="808" y="113" text-anchor="middle" font-size="9" fill="#E69F00" font-weight="normal">SNP</text>
+<rect x="710" y="140" width="115" height="13" rx="2" fill="#56B4E9" opacity="0.75"/>
+<polygon points="825,146.5 818,142 818,151" fill="#56B4E9" opacity="0.75"/>
+<rect x="806" y="140" width="4" height="13" rx="0" fill="#ffffff" opacity="0.8"/>
+<rect x="720" y="156" width="115" height="13" rx="2" fill="#E69F00" opacity="0.75"/>
+<polygon points="835,162.5 828,158 828,167" fill="#E69F00" opacity="0.75"/>
+<rect x="806" y="156" width="4" height="13" rx="0" fill="#E69F00" opacity="1"/>
+<rect x="714" y="172" width="115" height="13" rx="2" fill="#56B4E9" opacity="0.75"/>
+<polygon points="829,178.5 822,174 822,183" fill="#56B4E9" opacity="0.75"/>
+<rect x="806" y="172" width="4" height="13" rx="0" fill="#ffffff" opacity="0.8"/>
+<rect x="724" y="188" width="115" height="13" rx="2" fill="#E69F00" opacity="0.75"/>
+<polygon points="839,194.5 832,190 832,199" fill="#E69F00" opacity="0.75"/>
+<rect x="806" y="188" width="4" height="13" rx="0" fill="#E69F00" opacity="1"/>
+<rect x="716" y="204" width="115" height="13" rx="2" fill="#56B4E9" opacity="0.75"/>
+<polygon points="831,210.5 824,206 824,215" fill="#56B4E9" opacity="0.75"/>
+<rect x="806" y="204" width="4" height="13" rx="0" fill="#ffffff" opacity="0.8"/>
+<rect x="718" y="220" width="115" height="13" rx="2" fill="#E69F00" opacity="0.75"/>
+<polygon points="833,226.5 826,222 826,231" fill="#E69F00" opacity="0.75"/>
+<rect x="806" y="220" width="4" height="13" rx="0" fill="#E69F00" opacity="1"/>
+<text x="820" y="253" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal">reads mapped to reference</text>
+<text x="808" y="268" text-anchor="middle" font-size="9" fill="#E69F00" font-weight="normal">↑ variant detected</text>
+<text x="480.0" y="480" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal">Sequencing reads from one end of each fragment (~150 bp); the rest of the fragment is not sequenced.</text>
+<text x="480.0" y="496" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal">Reads aligned to reference reveal mismatches such as SNPs relative to the reference genome.</text>
+</svg>

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#111111"/>
+<line x1="480" y1="14" x2="480" y2="526" stroke="#444444" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="480" y="270" text-anchor="middle" font-size="13" fill="#888888" font-weight="600" font-family="Arial,sans-serif">or</text>
+<text x="266" y="26" text-anchor="middle" font-size="11" fill="#56B4E9" font-weight="600" font-family="Arial,sans-serif">What you see: consecutive mismatches</text>
+<rect x="70" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="83" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="98" y="48" width="26" height="22" rx="3" fill="#56B4E9" opacity="0.8"/>
+<text x="111" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="126" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="139" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="154" y="48" width="26" height="22" rx="3" fill="#E69F00" opacity="0.8"/>
+<text x="167" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="182" y="48" width="26" height="22" rx="3" fill="#D55E00" opacity="1.0"/>
+<text x="195" y="65" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="210" y="48" width="26" height="22" rx="3" fill="#D55E00" opacity="1.0"/>
+<text x="223" y="65" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="238" y="48" width="26" height="22" rx="3" fill="#D55E00" opacity="1.0"/>
+<text x="251" y="65" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="266" y="48" width="26" height="22" rx="3" fill="#E69F00" opacity="0.8"/>
+<text x="279" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="294" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="307" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="322" y="48" width="26" height="22" rx="3" fill="#009E73" opacity="0.8"/>
+<text x="335" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="350" y="48" width="26" height="22" rx="3" fill="#009E73" opacity="0.8"/>
+<text x="363" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="378" y="48" width="26" height="22" rx="3" fill="#56B4E9" opacity="0.8"/>
+<text x="391" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="406" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="419" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="434" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="447" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<text x="64" y="63" text-anchor="end" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Ref</text>
+<text x="467" y="63" text-anchor="start" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">···</text>
+<rect x="70" y="82" width="194" height="18" rx="3" fill="#009E73" opacity="0.42"/>
+<polygon points="264,91 258,87 258,95" fill="#009E73" opacity="0.42"/>
+<rect x="182" y="83" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="195" y="95" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="210" y="83" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="223" y="95" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="238" y="83" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="251" y="95" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="70" y="114" width="194" height="18" rx="3" fill="#009E73" opacity="0.42"/>
+<polygon points="264,123 258,119 258,127" fill="#009E73" opacity="0.42"/>
+<rect x="182" y="115" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="195" y="127" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="210" y="115" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="223" y="127" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="238" y="115" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="251" y="127" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="98" y="146" width="194" height="18" rx="3" fill="#009E73" opacity="0.42"/>
+<polygon points="292,155 286,151 286,159" fill="#009E73" opacity="0.42"/>
+<rect x="182" y="147" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="195" y="159" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="210" y="147" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="223" y="159" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="238" y="147" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="251" y="159" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="98" y="178" width="194" height="18" rx="3" fill="#009E73" opacity="0.42"/>
+<polygon points="292,187 286,183 286,191" fill="#009E73" opacity="0.42"/>
+<rect x="182" y="179" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="195" y="191" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="210" y="179" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="223" y="191" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="238" y="179" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="251" y="191" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="126" y="210" width="194" height="18" rx="3" fill="#009E73" opacity="0.42"/>
+<polygon points="320,219 314,215 314,223" fill="#009E73" opacity="0.42"/>
+<rect x="182" y="211" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="195" y="223" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="210" y="211" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="223" y="223" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="238" y="211" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="251" y="223" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="126" y="242" width="194" height="18" rx="3" fill="#009E73" opacity="0.42"/>
+<polygon points="320,251 314,247 314,255" fill="#009E73" opacity="0.42"/>
+<rect x="182" y="243" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="195" y="255" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="210" y="243" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="223" y="255" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="238" y="243" width="26" height="16" rx="2" fill="#D55E00" opacity="0.95"/>
+<text x="251" y="255" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="66" y="308" width="400" height="96" rx="5" fill="#56B4E9" opacity="0.07" stroke="#56B4E9" stroke-width="0.6"/>
+<text x="266" y="324" text-anchor="middle" font-size="10" fill="#56B4E9" font-weight="600" font-family="Arial,sans-serif">3 consecutive mismatches (pos 5–7)</text>
+<text x="266" y="340" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Same alt alleles in every read</text>
+<text x="266" y="356" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Full coverage — no gaps visible</text>
+<text x="266" y="372" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Could be 3 linked SNVs on one haplotype</text>
+<text x="266" y="388" text-anchor="middle" font-size="9" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">→ Or misaligned reads from a deletion?</text>
+<text x="691" y="26" text-anchor="middle" font-size="11" fill="#E69F00" font-weight="600" font-family="Arial,sans-serif">Could be: a 3-base deletion</text>
+<rect x="495" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="508" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="523" y="48" width="26" height="22" rx="3" fill="#56B4E9" opacity="0.8"/>
+<text x="536" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="551" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="564" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="579" y="48" width="26" height="22" rx="3" fill="#E69F00" opacity="0.8"/>
+<text x="592" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="607" y="48" width="26" height="22" rx="3" fill="#D55E00" opacity="0.1" stroke="#D55E00" stroke-width="1"/>
+<rect x="635" y="48" width="26" height="22" rx="3" fill="#D55E00" opacity="0.1" stroke="#D55E00" stroke-width="1"/>
+<rect x="663" y="48" width="26" height="22" rx="3" fill="#D55E00" opacity="0.1" stroke="#D55E00" stroke-width="1"/>
+<rect x="691" y="48" width="26" height="22" rx="3" fill="#E69F00" opacity="0.8"/>
+<text x="704" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="719" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="732" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="747" y="48" width="26" height="22" rx="3" fill="#009E73" opacity="0.8"/>
+<text x="760" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="775" y="48" width="26" height="22" rx="3" fill="#009E73" opacity="0.8"/>
+<text x="788" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="803" y="48" width="26" height="22" rx="3" fill="#56B4E9" opacity="0.8"/>
+<text x="816" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="831" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="844" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="859" y="48" width="26" height="22" rx="3" fill="#0072B2" opacity="0.8"/>
+<text x="872" y="65" text-anchor="middle" font-size="9" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<text x="489" y="63" text-anchor="end" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Ref</text>
+<text x="892" y="63" text-anchor="start" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">···</text>
+<text x="648" y="40" text-anchor="middle" font-size="9" fill="#D55E00" font-weight="normal" font-family="Arial,sans-serif">deleted</text>
+<line x1="607" y1="47" x2="689" y2="47" stroke="#D55E00" stroke-width="1.5"/>
+<rect x="495" y="82" width="102" height="18" rx="3" fill="#56B4E9" opacity="0.65"/>
+<rect x="597" y="82" width="10" height="18" rx="2" fill="#E69F00" opacity="0.8"/>
+<rect x="523" y="114" width="74" height="18" rx="3" fill="#56B4E9" opacity="0.65"/>
+<rect x="597" y="114" width="10" height="18" rx="2" fill="#E69F00" opacity="0.8"/>
+<rect x="495" y="146" width="102" height="18" rx="3" fill="#56B4E9" opacity="0.65"/>
+<rect x="597" y="146" width="10" height="18" rx="2" fill="#E69F00" opacity="0.8"/>
+<rect x="691" y="178" width="10" height="18" rx="2" fill="#E69F00" opacity="0.8"/>
+<rect x="701" y="178" width="184" height="18" rx="3" fill="#56B4E9" opacity="0.65"/>
+<polygon points="885,187 879,183 879,191" fill="#56B4E9" opacity="0.65"/>
+<rect x="691" y="210" width="10" height="18" rx="2" fill="#E69F00" opacity="0.8"/>
+<rect x="701" y="210" width="184" height="18" rx="3" fill="#56B4E9" opacity="0.65"/>
+<polygon points="885,219 879,215 879,223" fill="#56B4E9" opacity="0.65"/>
+<rect x="719" y="242" width="10" height="18" rx="2" fill="#E69F00" opacity="0.8"/>
+<rect x="729" y="242" width="156" height="18" rx="3" fill="#56B4E9" opacity="0.65"/>
+<polygon points="885,251 879,247 879,255" fill="#56B4E9" opacity="0.65"/>
+<rect x="607" y="80" width="84" height="214" rx="3" fill="#D55E00" opacity="0.07"/>
+<text x="649" y="191" text-anchor="middle" font-size="10" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">no coverage</text>
+<rect x="491" y="308" width="400" height="96" rx="5" fill="#E69F00" opacity="0.07" stroke="#E69F00" stroke-width="0.6"/>
+<text x="691" y="324" text-anchor="middle" font-size="10" fill="#E69F00" font-weight="600" font-family="Arial,sans-serif">3-base deletion at positions 5–7</text>
+<text x="691" y="340" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Reads soft-clipped at both breakpoints</text>
+<text x="691" y="356" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Coverage gap at deleted region</text>
+<text x="691" y="372" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">What looked like mismatches were misaligned bases</text>
+<text x="691" y="388" text-anchor="middle" font-size="9" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">→ Also consistent with the read pileup!</text>
+<rect x="18" y="418" width="924" height="68" rx="5" fill="#D55E00" opacity="0.07" stroke="#D55E00" stroke-width="0.8"/>
+<text x="480" y="438" text-anchor="middle" font-size="10" fill="#ffffff" font-weight="600" font-family="Arial,sans-serif">Same read pileup — two valid explanations</text>
+<text x="480" y="456" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Long reads that physically span the region, or paired-end discordance analysis,</text>
+<text x="480" y="472" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">are needed to determine whether this is a cluster of SNVs or a small deletion</text>
+</svg>

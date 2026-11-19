@@ -7,12 +7,13 @@ interface Props {
   date?: string;
   course?: string;
   googleFont?: string;
+  disclosure?: string;
   body: string;
 }
 
-const { title, description, author, affiliation, date, course, googleFont, body } = Astro.props;
+const { title, description, author, affiliation, date, course, googleFont, disclosure, body } = Astro.props;
 
-const showTitleSlide = !!(title && (author || date || course || description));
+const showTitleSlide = !!(title && (author || date || course || description || disclosure));
 ---
 <!doctype html>
 <html lang="en">
@@ -36,13 +37,18 @@ const showTitleSlide = !!(title && (author || date || course || description));
     <div class="reveal">
       <div class="slides">
         {showTitleSlide && (
-          <section>
+          <section class="title-slide">
               <h1>{title}</h1>
-              {description && <p><em>{description}</em></p>}
-              {author && <p>{author}</p>}
-              {affiliation && <p>{affiliation}</p>}
-              {course && <p>{course}</p>}
-              {date && <p>{date}</p>}
+              {description && <p class="ts-description"><em>{description}</em></p>}
+              {(author || affiliation || course || date) && (
+                <div class="ts-meta">
+                  {author && <p>{author}</p>}
+                  {affiliation && <p>{affiliation}</p>}
+                  {course && <p>{course}</p>}
+                  {date && <p>{date}</p>}
+                </div>
+              )}
+              {disclosure && <p class="ts-disclosure">{disclosure}</p>}
           </section>
         )}
         <section data-markdown data-separator="^---$" data-separator-vertical="^--$" data-separator-notes="^Note:">
@@ -68,6 +74,25 @@ const showTitleSlide = !!(title && (author || date || course || description));
         transition: 'none',
         plugins: [Markdown, Highlight, Notes, Math.KaTeX],
       });
-    </script>
+
+      // Inline SVG images so they inherit CSS (font-family, etc.)
+      Reveal.on('ready', async () => {
+        const imgs = document.querySelectorAll('.reveal .slides img[src$=".svg"]');
+        await Promise.all(Array.from(imgs).map(async (img) => {
+          try {
+            const res = await fetch(img.src);
+            const text = await res.text();
+            const tmp = document.createElement('div');
+            tmp.innerHTML = text;
+            const svg = tmp.querySelector('svg');
+            if (!svg) return;
+            svg.setAttribute('class', img.getAttribute('class') || '');
+            if (img.style.cssText) svg.style.cssText = img.style.cssText;
+            img.replaceWith(svg);
+          } catch (e) { console.warn('SVG inline failed:', img.src, e); }
+        }));
+        Reveal.layout();
+      });
+</script>
   </body>
 </html>

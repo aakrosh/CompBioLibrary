@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 58 960 482">
+<rect x="0" y="0" width="960" height="540" fill="#111111" rx="0"/>
+<line x1="100" y1="70" x2="100" y2="450" stroke="#888888" stroke-width="1.5"/>
+<line x1="100" y1="450" x2="640" y2="450" stroke="#888888" stroke-width="1.5"/>
+<text x="20" y="260" fill="#ffffff" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" transform="rotate(-90 20 260)">Allele Frequency (%)</text>
+<line x1="100" y1="450" x2="640" y2="450" stroke="#444444" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="92" y="454" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">0</text>
+<line x1="100" y1="374" x2="640" y2="374" stroke="#444444" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="92" y="378" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">20</text>
+<line x1="100" y1="298" x2="640" y2="298" stroke="#444444" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="92" y="302" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">40</text>
+<line x1="100" y1="222" x2="640" y2="222" stroke="#444444" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="92" y="226" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">60</text>
+<line x1="100" y1="146" x2="640" y2="146" stroke="#444444" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="92" y="150" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">80</text>
+<line x1="100" y1="70" x2="640" y2="70" stroke="#444444" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="92" y="74" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">100</text>
+<rect x="155" y="336" width="70" height="114" fill="#D55E00" rx="4" opacity="0.85"/>
+<text x="190" y="398" fill="#ffffff" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">30%</text>
+<rect x="245" y="184" width="70" height="266" fill="#444444" rx="4" opacity="0.85"/>
+<text x="280" y="322" fill="#ffffff" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">70%</text>
+<text x="235" y="468" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Cases</text>
+<rect x="425" y="393" width="70" height="57" fill="#D55E00" rx="4" opacity="0.85"/>
+<text x="460" y="426" fill="#ffffff" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">15%</text>
+<rect x="515" y="127" width="70" height="323" fill="#444444" rx="4" opacity="0.85"/>
+<text x="550" y="293" fill="#ffffff" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">85%</text>
+<text x="505" y="468" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Controls</text>
+<rect x="110" y="484" width="14" height="14" fill="#D55E00" rx="2" opacity="0.85"/>
+<text x="130" y="495" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">Risk allele A</text>
+<rect x="270" y="484" width="14" height="14" fill="#444444" rx="2" opacity="0.85"/>
+<text x="290" y="495" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">Ref allele T</text>
+<rect x="670" y="70" width="270" height="220" fill="#1c1c1c" rx="8"/>
+<text x="805" y="92" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Odds Ratio Calculation</text>
+<text x="805" y="115" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">OR  =  (cases with A / cases without A)</text>
+<text x="805" y="131" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">       ÷  (controls with A / controls without A)</text>
+<line x1="680" y1="142" x2="930" y2="142" stroke="#444444" stroke-width="0.5"/>
+<text x="805" y="160" fill="#ffffff" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">OR  =  (0.30 / 0.70) ÷ (0.15 / 0.85)</text>
+<text x="805" y="180" fill="#E69F00" font-size="16" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">OR  ≈  2.4</text>
+<text x="805" y="200" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">carriers have 2.4× higher odds of disease</text>
+<text x="805" y="240" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Test: chi-square or logistic regression</text>
+<text x="805" y="255" fill="#ffffff" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Effect measure:</text>
+<text x="805" y="270" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">OR (case-control),</text>
+<text x="805" y="285" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">RR (cohort studies)</text>
+</svg>

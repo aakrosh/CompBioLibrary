@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#111111"/>
+<line x1="480" y1="20" x2="480" y2="516" stroke="#333333" stroke-width="1"/>
+
+<!-- ═══ LEFT PANEL: Repeat Ambiguity ═══ -->
+<text x="240" y="26" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">Repeat Ambiguity</text>
+<text x="240" y="43" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Reads from repeated sequences have uncertain mapping origin</text>
+
+<!-- Reference track -->
+<text x="106" y="73" text-anchor="end" font-size="10" fill="#ffffff" font-weight="normal" font-family="Arial,sans-serif">Reference</text>
+<rect x="110" y="58" width="52" height="22" fill="#444444" rx="2"/>
+<rect x="164" y="58" width="96" height="22" fill="#E69F00" rx="2" opacity="0.85"/>
+<rect x="262" y="58" width="28" height="22" fill="#444444" rx="2"/>
+<rect x="292" y="58" width="96" height="22" fill="#E69F00" rx="2" opacity="0.85"/>
+<rect x="390" y="58" width="48" height="22" fill="#444444" rx="2"/>
+
+<!-- Copy labels -->
+<text x="212" y="95" text-anchor="middle" font-size="10" fill="#E69F00" font-weight="600" font-family="Arial,sans-serif">Copy 1</text>
+<text x="340" y="95" text-anchor="middle" font-size="10" fill="#E69F00" font-weight="600" font-family="Arial,sans-serif">Copy 2</text>
+
+<!-- Identical annotation between copies -->
+<line x1="212" y1="51" x2="340" y2="51" stroke="#555555" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="212" y1="48" x2="212" y2="54" stroke="#555555" stroke-width="1"/>
+<line x1="340" y1="48" x2="340" y2="54" stroke="#555555" stroke-width="1"/>
+<text x="276" y="47" text-anchor="middle" font-size="10" fill="#666666" font-weight="normal" font-family="Arial,sans-serif">identical</text>
+
+<!-- Reads label -->
+<text x="106" y="128" text-anchor="end" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Reads</text>
+<text x="106" y="141" text-anchor="end" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">(150 bp)</text>
+
+<!-- Two solid reads from flanking unique region -->
+<rect x="110" y="106" width="134" height="20" fill="#56B4E9" rx="2" opacity="0.6"/>
+<polygon points="244,116 237,110 237,122" fill="#56B4E9" opacity="0.6"/>
+<rect x="128" y="130" width="134" height="20" fill="#009E73" rx="2" opacity="0.6"/>
+<polygon points="262,140 255,134 255,146" fill="#009E73" opacity="0.6"/>
+
+<!-- Three ambiguous reads from copy 2 (faded, dashed border, same width as solid reads) -->
+<rect x="273" y="106" width="134" height="20" fill="#E69F00" rx="2" opacity="0.2" stroke="#E69F00" stroke-width="1" stroke-dasharray="3,2"/>
+<polygon points="407,116 400,110 400,122" fill="#E69F00" opacity="0.2"/>
+<text x="340" y="120" text-anchor="middle" font-size="13" fill="#E69F00" font-weight="700" font-family="Arial,sans-serif">?</text>
+<rect x="273" y="130" width="134" height="20" fill="#E69F00" rx="2" opacity="0.2" stroke="#E69F00" stroke-width="1" stroke-dasharray="3,2"/>
+<polygon points="407,140 400,134 400,146" fill="#E69F00" opacity="0.2"/>
+<text x="340" y="144" text-anchor="middle" font-size="13" fill="#E69F00" font-weight="700" font-family="Arial,sans-serif">?</text>
+<rect x="273" y="154" width="134" height="20" fill="#E69F00" rx="2" opacity="0.2" stroke="#E69F00" stroke-width="1" stroke-dasharray="3,2"/>
+<polygon points="407,164 400,158 400,170" fill="#E69F00" opacity="0.2"/>
+<text x="340" y="168" text-anchor="middle" font-size="13" fill="#E69F00" font-weight="700" font-family="Arial,sans-serif">?</text>
+
+<!-- MAPQ annotation below ambiguous reads -->
+<text x="340" y="186" text-anchor="middle" font-size="10" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">MAPQ = 0 → typically excluded</text>
+
+<!-- Coverage depth track -->
+<text x="106" y="221" text-anchor="end" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Coverage</text>
+<line x1="110" y1="250" x2="438" y2="250" stroke="#333333" stroke-width="1"/>
+
+<!-- Coverage area: left flank + copy 1 (up to where shown reads end at x=262) -->
+<polygon points="110,250 110,222 262,222 262,250" fill="#56B4E9" opacity="0.25"/>
+
+<!-- Coverage gap at copy 2: bracket at baseline, 0× label above -->
+<text x="340" y="246" text-anchor="middle" font-size="10" fill="#D55E00" font-weight="normal" font-family="Arial,sans-serif">0×</text>
+<line x1="292" y1="250" x2="388" y2="250" stroke="#D55E00" stroke-width="1.5"/>
+<line x1="292" y1="247" x2="292" y2="253" stroke="#D55E00" stroke-width="1.5"/>
+<line x1="388" y1="247" x2="388" y2="253" stroke="#D55E00" stroke-width="1.5"/>
+<text x="340" y="264" text-anchor="middle" font-size="10" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">coverage gap</text>
+
+<!-- Coverage area: right flank (normal) -->
+<polygon points="390,250 390,222 438,222 438,250" fill="#56B4E9" opacity="0.25"/>
+
+<!-- Annotation box -->
+<rect x="110" y="284" width="348" height="62" fill="#1c1c1c" rx="4"/>
+<text x="284" y="302" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">~50% of the human genome is repetitive</text>
+<text x="284" y="318" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">~8.5% of loci are difficult to call variants</text>
+<text x="284" y="334" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">These regions harbor clinically important SVs and CNVs</text>
+
+<!-- Note -->
+<text x="240" y="370" text-anchor="middle" font-size="10" fill="#666666" font-weight="normal" font-family="Arial,sans-serif">e.g., SMN1/SMN2 (spinal muscular atrophy), HBA1/HBA2 (thalassemia)</text>
+
+<!-- Left caption -->
+<line x1="20" y1="462" x2="462" y2="462" stroke="#444444" stroke-width="0.5"/>
+<text x="240" y="476" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Difficult regions are enriched for structural variants, copy-number</text>
+<text x="240" y="491" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">variation, and dosage-sensitive disease genes</text>
+
+<!-- ═══ RIGHT PANEL: Sequencing Errors ═══ -->
+<text x="720" y="26" text-anchor="middle" font-size="16" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">Sequencing Errors</text>
+<text x="720" y="43" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Single-read differences are usually errors, not real variants</text>
+
+<!-- Reference track -->
+<text x="574" y="73" text-anchor="end" font-size="10" fill="#ffffff" font-weight="normal" font-family="Arial,sans-serif">Reference</text>
+<!-- 5 positions, rect width=58, 2px gap (60px each), starting x=578 -->
+<rect x="578" y="58" width="58" height="28" fill="#009E73" rx="3" opacity="0.9"/>
+<text x="607" y="78" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="638" y="58" width="58" height="28" fill="#56B4E9" rx="3" opacity="0.9"/>
+<text x="667" y="78" text-anchor="middle" font-size="13" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="698" y="58" width="58" height="28" fill="#0072B2" rx="3" opacity="0.9"/>
+<text x="727" y="78" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+<!-- Pos 4: A — the error position -->
+<rect x="758" y="58" width="58" height="28" fill="#56B4E9" rx="3" opacity="0.9"/>
+<text x="787" y="78" text-anchor="middle" font-size="13" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="818" y="58" width="58" height="28" fill="#E69F00" rx="3" opacity="0.9"/>
+<text x="847" y="78" text-anchor="middle" font-size="13" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<text x="886" y="77" text-anchor="start" font-size="13" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">···</text>
+
+<!-- Reads label -->
+<text x="574" y="122" text-anchor="end" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Short reads</text>
+<text x="574" y="135" text-anchor="end" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">(7 shown)</text>
+
+<!-- Dashed vertical line at center of pos 4 (x=787) -->
+<line x1="787" y1="88" x2="787" y2="338" stroke="#D55E00" stroke-width="1" stroke-dasharray="4,3"/>
+
+<!-- 7 reads, rect x=578 w=298 h=26, arrowhead at x=882, pos-4 overlay at x=758 -->
+<!-- Read 0 (y=102): A matches reference -->
+<rect x="578" y="102" width="298" height="26" fill="#56B4E9" rx="2" opacity="0.4"/>
+<polygon points="882,115 876,109 876,121" fill="#56B4E9" opacity="0.4"/>
+<rect x="758" y="104" width="58" height="22" fill="#56B4E9" rx="2" opacity="0.9"/>
+<text x="787" y="119" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+
+<!-- Read 1 (y=134): A matches reference -->
+<rect x="578" y="134" width="298" height="26" fill="#009E73" rx="2" opacity="0.4"/>
+<polygon points="882,147 876,141 876,153" fill="#009E73" opacity="0.4"/>
+<rect x="758" y="136" width="58" height="22" fill="#56B4E9" rx="2" opacity="0.9"/>
+<text x="787" y="151" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+
+<!-- Read 2 (y=166): SEQUENCING ERROR — C instead of A -->
+<rect x="578" y="166" width="298" height="26" fill="#56B4E9" rx="2" opacity="0.4"/>
+<polygon points="882,179 876,173 876,185" fill="#56B4E9" opacity="0.4"/>
+<rect x="758" y="168" width="58" height="22" fill="#D55E00" rx="2" opacity="0.95"/>
+<text x="787" y="183" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">C</text>
+
+<!-- Read 3 (y=198): A matches reference -->
+<rect x="578" y="198" width="298" height="26" fill="#009E73" rx="2" opacity="0.4"/>
+<polygon points="882,211 876,205 876,217" fill="#009E73" opacity="0.4"/>
+<rect x="758" y="200" width="58" height="22" fill="#56B4E9" rx="2" opacity="0.9"/>
+<text x="787" y="215" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+
+<!-- Read 4 (y=230): A matches reference -->
+<rect x="578" y="230" width="298" height="26" fill="#56B4E9" rx="2" opacity="0.4"/>
+<polygon points="882,243 876,237 876,249" fill="#56B4E9" opacity="0.4"/>
+<rect x="758" y="232" width="58" height="22" fill="#56B4E9" rx="2" opacity="0.9"/>
+<text x="787" y="247" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+
+<!-- Read 5 (y=262): A matches reference -->
+<rect x="578" y="262" width="298" height="26" fill="#009E73" rx="2" opacity="0.4"/>
+<polygon points="882,275 876,269 876,281" fill="#009E73" opacity="0.4"/>
+<rect x="758" y="264" width="58" height="22" fill="#56B4E9" rx="2" opacity="0.9"/>
+<text x="787" y="279" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+
+<!-- Read 6 (y=294): A matches reference -->
+<rect x="578" y="294" width="298" height="26" fill="#56B4E9" rx="2" opacity="0.4"/>
+<polygon points="882,307 876,301 876,313" fill="#56B4E9" opacity="0.4"/>
+<rect x="758" y="296" width="58" height="22" fill="#56B4E9" rx="2" opacity="0.9"/>
+<text x="787" y="311" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+
+<!-- Annotation box -->
+<rect x="578" y="342" width="310" height="68" fill="#1c1c1c" rx="4"/>
+<text x="733" y="359" text-anchor="middle" font-size="10" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">1 of 7 reads: C ≠ A</text>
+<text x="733" y="375" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Likely sequencing error (rate ~0.1–0.5%)</text>
+<text x="733" y="391" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Require ≥3 reads supporting alt allele to call a variant</text>
+
+<!-- vs real SNV note -->
+<text x="720" y="428" text-anchor="middle" font-size="10" fill="#666666" font-weight="normal" font-family="Arial,sans-serif">vs. true heterozygous SNV: ~15 of 30 reads would carry the alt allele</text>
+
+<!-- Right caption -->
+<line x1="490" y1="462" x2="952" y2="462" stroke="#444444" stroke-width="0.5"/>
+<text x="720" y="476" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">At 30× coverage, minimum read-support thresholds separate</text>
+<text x="720" y="491" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">true variants from errors with &gt;99% specificity</text>
+
+</svg>

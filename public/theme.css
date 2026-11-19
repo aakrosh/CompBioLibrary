@@ -49,3 +49,35 @@
   font-size: 0.5em;
   color: #888;
 }
+
+.reveal .slides small {
+  font-size: 0.5em;
+  color: #aaa;
+  line-height: 1.4;
+}
+
+.reveal .slides svg text,
+.reveal .slides svg tspan {
+  font-family: inherit;
+}
+
+.reveal .title-slide h1 {
+  margin-bottom: 0.15em;
+}
+
+.reveal .title-slide .ts-description {
+  margin: 0 0 1.5em;
+}
+
+.reveal .title-slide .ts-meta p {
+  margin: 0.15em 0;
+  font-size: 0.85em;
+  color: #ccc;
+}
+
+.reveal .title-slide .ts-disclosure {
+  font-size: 0.45em;
+  color: #999;
+  text-align: center;
+  margin-top: 2em;
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<rect x="0" y="0" width="960" height="540" fill="#111111" rx="0"/>
+<text x="480" y="30" fill="#ffffff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Errors in DNA Replication</text>
+<text x="480" y="52" fill="#888888" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Replication errors that evade proofreading create permanent mutations</text>
+<text x="230" y="108" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">1. Template strand</text>
+<rect x="178" y="145" width="24" height="24" fill="#0072B2" rx="3"/>
+<text x="190" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">G</text>
+<rect x="205" y="145" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="217" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<rect x="232" y="145" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="244" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<rect x="259" y="145" width="24" height="24" fill="#009E73" rx="3"/>
+<text x="271" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">C</text>
+<text x="172" y="160" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">5'</text>
+<text x="291" y="160" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">3'</text>
+<line x1="190" y1="169" x2="190" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="178" y="177" width="24" height="24" fill="#444444" rx="3" opacity="0.3"/>
+<text x="190" y="192" fill="#444444" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">?</text>
+<line x1="217" y1="169" x2="217" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="205" y="177" width="24" height="24" fill="#444444" rx="3" opacity="0.3"/>
+<text x="217" y="192" fill="#444444" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">?</text>
+<line x1="244" y1="169" x2="244" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="232" y="177" width="24" height="24" fill="#444444" rx="3" opacity="0.3"/>
+<text x="244" y="192" fill="#444444" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">?</text>
+<line x1="271" y1="169" x2="271" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="259" y="177" width="24" height="24" fill="#444444" rx="3" opacity="0.3"/>
+<text x="271" y="192" fill="#444444" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">?</text>
+<text x="172" y="192" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">3'</text>
+<text x="230" y="231" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">template</text>
+<text x="230" y="247" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">new strand (forming)</text>
+<text x="230" y="281" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Polymerase reads</text>
+<text x="230" y="296" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">template 3'→5', synthesizes</text>
+<text x="230" y="311" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">new strand 5'→3'</text>
+<text x="530" y="108" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">2. Misincorporation</text>
+<rect x="478" y="145" width="24" height="24" fill="#0072B2" rx="3"/>
+<text x="490" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">G</text>
+<rect x="505" y="145" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="517" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<rect x="532" y="145" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="544" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<rect x="559" y="145" width="24" height="24" fill="#009E73" rx="3"/>
+<text x="571" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">C</text>
+<text x="472" y="160" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">5'</text>
+<text x="591" y="160" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">3'</text>
+<line x1="490" y1="169" x2="490" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="478" y="177" width="24" height="24" fill="#D55E00" rx="3"/>
+<text x="490" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<line x1="517" y1="169" x2="517" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="505" y="177" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="517" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<line x1="544" y1="169" x2="544" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="532" y="177" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="544" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<line x1="571" y1="169" x2="571" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="559" y="177" width="24" height="24" fill="#0072B2" rx="3"/>
+<text x="571" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">G</text>
+<text x="472" y="192" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">3'</text>
+<text x="591" y="192" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">5'</text>
+<text x="490" y="133" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">✗ G pairs with A</text>
+<line x1="490" y1="137" x2="490" y2="145" stroke="#D55E00" stroke-width="1.5"/>
+<text x="530" y="231" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">G:A mismatch</text>
+<text x="530" y="247" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">(evades proofreading)</text>
+<text x="530" y="281" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Proofreading corrects</text>
+<text x="530" y="296" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">~1 in 10⁵ errors; some</text>
+<text x="530" y="311" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">mismatches still escape</text>
+<text x="830" y="108" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">3. Fixed mutation</text>
+<text x="830" y="135" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">daughter 1 (normal):</text>
+<rect x="778" y="145" width="24" height="24" fill="#0072B2" rx="3"/>
+<text x="790" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">G</text>
+<line x1="790" y1="169" x2="790" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="778" y="177" width="24" height="24" fill="#009E73" rx="3"/>
+<text x="790" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">C</text>
+<rect x="805" y="145" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="817" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<line x1="817" y1="169" x2="817" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="805" y="177" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="817" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<rect x="832" y="145" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="844" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<line x1="844" y1="169" x2="844" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="832" y="177" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="844" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<rect x="859" y="145" width="24" height="24" fill="#009E73" rx="3"/>
+<text x="871" y="164" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">C</text>
+<line x1="871" y1="169" x2="871" y2="177" stroke="#444444" stroke-width="1.5"/>
+<rect x="859" y="177" width="24" height="24" fill="#0072B2" rx="3"/>
+<text x="871" y="196" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">G</text>
+<text x="830" y="241" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">daughter 2 (mutant):</text>
+<rect x="778" y="251" width="24" height="24" fill="#D55E00" rx="3"/>
+<text x="790" y="270" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<line x1="790" y1="275" x2="790" y2="283" stroke="#444444" stroke-width="1.5"/>
+<rect x="778" y="283" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="790" y="302" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<rect x="805" y="251" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="817" y="270" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<line x1="817" y1="275" x2="817" y2="283" stroke="#444444" stroke-width="1.5"/>
+<rect x="805" y="283" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="817" y="302" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<rect x="832" y="251" width="24" height="24" fill="#E69F00" rx="3"/>
+<text x="844" y="270" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">T</text>
+<line x1="844" y1="275" x2="844" y2="283" stroke="#444444" stroke-width="1.5"/>
+<rect x="832" y="283" width="24" height="24" fill="#56B4E9" rx="3"/>
+<text x="844" y="302" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">A</text>
+<rect x="859" y="251" width="24" height="24" fill="#009E73" rx="3"/>
+<text x="871" y="270" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">C</text>
+<line x1="871" y1="275" x2="871" y2="283" stroke="#444444" stroke-width="1.5"/>
+<rect x="859" y="283" width="24" height="24" fill="#0072B2" rx="3"/>
+<text x="871" y="302" fill="#111111" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">G</text>
+<text x="830" y="329" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">G:C → A:T  (permanent)</text>
+<text x="830" y="363" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">50% of daughters carry</text>
+<text x="830" y="378" fill="#888888" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">the mutation → de novo</text>
+<line x1="295" y1="165" x2="351" y2="165" stroke="#888888" stroke-width="2"/>
+<polygon points="355,165 347,160 347,170" fill="#888888"/>
+<line x1="595" y1="165" x2="651" y2="165" stroke="#888888" stroke-width="2"/>
+<polygon points="655,165 647,160 647,170" fill="#888888"/>
+</svg>

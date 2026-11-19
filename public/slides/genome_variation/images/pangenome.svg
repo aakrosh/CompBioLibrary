@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#111111"/>
+<rect x="15" y="48" width="272" height="468" rx="6" fill="#1c1c1c" opacity="1"/>
+<text x="151" y="68" text-anchor="middle" font-size="12" fill="#56B4E9" font-weight="600" font-family="Arial,sans-serif">Linear reference</text>
+<line x1="46" y1="115" x2="246" y2="115" stroke="#444444" stroke-width="4"/>
+<rect x="27" y="104" width="38" height="22" rx="4" fill="#444444" opacity="0.85"/>
+<rect x="77" y="104" width="38" height="22" rx="4" fill="#444444" opacity="0.85"/>
+<rect x="127" y="104" width="38" height="22" rx="4" fill="#0072B2" opacity="0.85"/>
+<rect x="177" y="104" width="38" height="22" rx="4" fill="#444444" opacity="0.85"/>
+<rect x="227" y="104" width="38" height="22" rx="4" fill="#444444" opacity="0.85"/>
+<text x="146" y="120" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">A</text>
+<text x="146" y="94" text-anchor="middle" font-size="9" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">variant site</text>
+<polygon points="146,101 141,95 151,95" fill="#E69F00"/>
+<text x="151" y="140" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">One allele (A) in reference</text>
+<rect x="27" y="174" width="248" height="56" rx="5" fill="#D55E00" opacity="0.08" stroke="#D55E00" stroke-width="0.8"/>
+<text x="151" y="190" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Alt allele T exists in population</text>
+<text x="151" y="206" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">but is not a node in the reference —</text>
+<text x="151" y="222" text-anchor="middle" font-size="9" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">it only appears as a mismatch</text>
+<text x="151" y="254" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Aligning reads to linear reference:</text>
+<rect x="27" y="272" width="248" height="16" rx="2" fill="#444444" opacity="0.5"/>
+<text x="146" y="283" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">A</text>
+<text x="35" y="283" text-anchor="start" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">ref:</text>
+<rect x="47" y="296" width="218" height="14" rx="2" fill="#56B4E9" opacity="0.7"/>
+<text x="146" y="306" text-anchor="middle" font-size="9" fill="#56B4E9" font-weight="700" font-family="Arial,sans-serif">A</text>
+<text x="35" y="306" text-anchor="start" font-size="9" fill="#009E73" font-weight="normal" font-family="Arial,sans-serif">✓</text>
+<rect x="47" y="316" width="218" height="14" rx="2" fill="#D55E00" opacity="0.5"/>
+<text x="146" y="326" text-anchor="middle" font-size="9" fill="#D55E00" font-weight="700" font-family="Arial,sans-serif">T</text>
+<text x="35" y="326" text-anchor="start" font-size="9" fill="#D55E00" font-weight="normal" font-family="Arial,sans-serif">✗</text>
+<text x="151" y="344" text-anchor="middle" font-size="9" fill="#D55E00" font-weight="normal" font-family="Arial,sans-serif">mismatch penalty → mapping difficulty</text>
+<rect x="23" y="414" width="256" height="56" rx="4" fill="#D55E00" opacity="0.1" stroke="#D55E00" stroke-width="0.8"/>
+<text x="151" y="430" text-anchor="middle" font-size="10" fill="#D55E00" font-weight="600" font-family="Arial,sans-serif">Reference bias</text>
+<text x="151" y="446" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Variants differing from reference are</text>
+<text x="151" y="462" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">harder to align and call accurately</text>
+<line x1="301" y1="282" x2="323" y2="282" stroke="#888888" stroke-width="2"/>
+<polygon points="326,282 318,277 318,287" fill="#888888"/>
+<rect x="329" y="48" width="623" height="468" rx="6" fill="#1c1c1c" opacity="1"/>
+<text x="640" y="68" text-anchor="middle" font-size="12" fill="#E69F00" font-weight="600" font-family="Arial,sans-serif">Variation graph (pangenome)</text>
+<rect x="418" y="212" width="175" height="120" rx="8" fill="#444444" opacity="0.09" stroke="#444444" stroke-width="0.5"/>
+<text x="505" y="206" text-anchor="middle" font-size="9" fill="#444444" font-weight="normal" font-family="Arial,sans-serif">SNP 1</text>
+<rect x="655" y="210" width="168" height="124" rx="8" fill="#444444" opacity="0.09" stroke="#444444" stroke-width="0.5"/>
+<text x="739" y="204" text-anchor="middle" font-size="9" fill="#444444" font-weight="normal" font-family="Arial,sans-serif">SNP 2</text>
+<path d="M 414,267.5 C 441.2,267.5 454.8,238 482,238" fill="none" stroke="#56B4E9" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 526,238 C 554.4,238 568.6,267.5 597,267.5" fill="none" stroke="#56B4E9" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 651,267.5 C 677.4,267.5 690.6,236 717,236" fill="none" stroke="#56B4E9" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 761,236 C 787.4,236 800.6,267.5 827,267.5" fill="none" stroke="#56B4E9" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 414,270.5 C 441.2,270.5 454.8,306 482,306" fill="none" stroke="#E69F00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 526,306 C 554.4,306 568.6,270.5 597,270.5" fill="none" stroke="#E69F00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 651,270.5 C 677.4,270.5 690.6,308 717,308" fill="none" stroke="#E69F00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 761,308 C 787.4,308 800.6,270.5 827,270.5" fill="none" stroke="#E69F00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 414,273.5 C 441.2,273.5 454.8,238 482,238" fill="none" stroke="#009E73" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 526,238 C 554.4,238 568.6,273.5 597,273.5" fill="none" stroke="#009E73" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 651,273.5 C 677.4,273.5 690.6,308 717,308" fill="none" stroke="#009E73" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 761,308 C 787.4,308 800.6,273.5 827,273.5" fill="none" stroke="#009E73" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 414,276.5 C 441.2,276.5 454.8,306 482,306" fill="none" stroke="#D55E00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 526,306 C 554.4,306 568.6,276.5 597,276.5" fill="none" stroke="#D55E00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 651,276.5 C 677.4,276.5 690.6,236 717,236" fill="none" stroke="#D55E00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<path d="M 761,236 C 787.4,236 800.6,276.5 827,276.5" fill="none" stroke="#D55E00" stroke-width="2.5" opacity="0.85" stroke-linecap="round"/>
+<rect x="360" y="260" width="54" height="24" rx="4" fill="#4a4a4a" opacity="0.95"/>
+<text x="387" y="277" text-anchor="middle" font-size="9" fill="#888888" font-weight="600" font-family="Arial,sans-serif">·····</text>
+<rect x="482" y="227" width="44" height="22" rx="4" fill="#0072B2" opacity="0.95"/>
+<text x="504" y="243" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="600" font-family="Arial,sans-serif">A</text>
+<rect x="482" y="295" width="44" height="22" rx="4" fill="#383838" opacity="0.95"/>
+<text x="504" y="311" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="600" font-family="Arial,sans-serif">T</text>
+<rect x="597" y="260" width="54" height="24" rx="4" fill="#4a4a4a" opacity="0.95"/>
+<text x="624" y="277" text-anchor="middle" font-size="9" fill="#888888" font-weight="600" font-family="Arial,sans-serif">·····</text>
+<rect x="717" y="225" width="44" height="22" rx="4" fill="#0072B2" opacity="0.95"/>
+<text x="739" y="241" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="600" font-family="Arial,sans-serif">C</text>
+<rect x="717" y="297" width="44" height="22" rx="4" fill="#383838" opacity="0.95"/>
+<text x="739" y="313" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="600" font-family="Arial,sans-serif">G</text>
+<rect x="827" y="260" width="54" height="24" rx="4" fill="#4a4a4a" opacity="0.95"/>
+<text x="854" y="277" text-anchor="middle" font-size="9" fill="#888888" font-weight="600" font-family="Arial,sans-serif">·····</text>
+<text x="504" y="223" text-anchor="middle" font-size="9" fill="#56B4E9" font-weight="normal" font-family="Arial,sans-serif">ref</text>
+<text x="504" y="323" text-anchor="middle" font-size="9" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">alt</text>
+<text x="739" y="221" text-anchor="middle" font-size="9" fill="#56B4E9" font-weight="normal" font-family="Arial,sans-serif">ref</text>
+<text x="739" y="325" text-anchor="middle" font-size="9" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">alt</text>
+<rect x="339" y="382" width="603" height="68" rx="5" fill="#009E73" opacity="0.08" stroke="#009E73" stroke-width="0.6"/>
+<text x="640" y="398" text-anchor="middle" font-size="10" fill="#009E73" font-weight="600" font-family="Arial,sans-serif">Any read aligns to its matching path</text>
+<text x="640" y="414" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">ref allele read → takes the ref branch</text>
+<text x="640" y="430" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">alt allele read → takes the alt branch</text>
+<text x="640" y="446" text-anchor="middle" font-size="9" fill="#009E73" font-weight="600" font-family="Arial,sans-serif">no mismatch penalty for either allele</text>
+<rect x="767" y="404" width="172" height="102" rx="5" fill="#444444" opacity="0.14"/>
+<text x="853" y="419" text-anchor="middle" font-size="10" fill="#888888" font-weight="600" font-family="Arial,sans-serif">Haplotypes</text>
+<rect x="775" y="434" width="20" height="11" rx="2" fill="#56B4E9" opacity="0.9"/>
+<text x="799" y="443" text-anchor="start" font-size="9" fill="#56B4E9" font-weight="normal" font-family="Arial,sans-serif">Hap 1 (ref)</text>
+<rect x="775" y="452" width="20" height="11" rx="2" fill="#E69F00" opacity="0.9"/>
+<text x="799" y="461" text-anchor="start" font-size="9" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">Hap 2</text>
+<rect x="775" y="470" width="20" height="11" rx="2" fill="#009E73" opacity="0.9"/>
+<text x="799" y="479" text-anchor="start" font-size="9" fill="#009E73" font-weight="normal" font-family="Arial,sans-serif">Hap 3</text>
+<rect x="775" y="488" width="20" height="11" rx="2" fill="#D55E00" opacity="0.9"/>
+<text x="799" y="497" text-anchor="start" font-size="9" fill="#D55E00" font-weight="normal" font-family="Arial,sans-serif">Hap 4</text>
+<text x="480" y="530" text-anchor="middle" font-size="9" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Shared nodes = sequence invariant across all haplotypes · Bubbles = variant sites · Paths = individual haplotypes</text>
+</svg>

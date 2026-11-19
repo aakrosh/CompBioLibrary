@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540">
+<rect x="0" y="0" width="860" height="540" fill="#111111" rx="0"/>
+<text x="430" y="28" fill="#ffffff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Maternal De Novo Mutation Hotspots</text>
+<text x="430" y="50" fill="#888888" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Chromosomes 8, 9, and 16 carry specific megabase-scale regions highly enriched for maternal de novo mutations</text>
+<line x1="60" y1="70" x2="60" y2="400" stroke="#888888" stroke-width="1.5"/>
+<line x1="60" y1="400" x2="820" y2="400" stroke="#888888" stroke-width="1.5"/>
+<line x1="60" y1="353" x2="820" y2="353" stroke="#444444" stroke-width="0.5" stroke-dasharray="2,4"/>
+<text x="54" y="357" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">0.5x</text>
+<line x1="60" y1="306" x2="820" y2="306" stroke="#444444" stroke-width="0.5" stroke-dasharray="2,4"/>
+<text x="54" y="310" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">1.0x</text>
+<line x1="60" y1="259" x2="820" y2="259" stroke="#444444" stroke-width="0.5" stroke-dasharray="2,4"/>
+<text x="54" y="263" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">1.5x</text>
+<line x1="60" y1="212" x2="820" y2="212" stroke="#444444" stroke-width="0.5" stroke-dasharray="2,4"/>
+<text x="54" y="216" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">2.0x</text>
+<line x1="60" y1="165" x2="820" y2="165" stroke="#444444" stroke-width="0.5" stroke-dasharray="2,4"/>
+<text x="54" y="169" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">2.5x</text>
+<line x1="60" y1="118" x2="820" y2="118" stroke="#444444" stroke-width="0.5" stroke-dasharray="2,4"/>
+<text x="54" y="122" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="end" font-weight="normal" style="">3.0x</text>
+<line x1="60" y1="306" x2="820" y2="306" stroke="#888888" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="826" y="310" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">avg</text>
+<rect x="62" y="301" width="30" height="99" fill="#444444" rx="2" opacity="0.45"/>
+<text x="77" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">1</text>
+<rect x="96" y="316" width="30" height="84" fill="#444444" rx="2" opacity="0.45"/>
+<text x="111" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">2</text>
+<rect x="130" y="306" width="30" height="94" fill="#444444" rx="2" opacity="0.45"/>
+<text x="145" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">3</text>
+<rect x="164" y="318" width="30" height="82" fill="#444444" rx="2" opacity="0.45"/>
+<text x="179" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">4</text>
+<rect x="198" y="304" width="30" height="96" fill="#444444" rx="2" opacity="0.45"/>
+<text x="213" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">5</text>
+<rect x="232" y="311" width="30" height="89" fill="#444444" rx="2" opacity="0.45"/>
+<text x="247" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">6</text>
+<rect x="266" y="299" width="30" height="101" fill="#444444" rx="2" opacity="0.45"/>
+<text x="281" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">7</text>
+<rect x="300" y="151" width="30" height="249" fill="#E69F00" rx="2" opacity="0.9"/>
+<text x="315" y="413" fill="#ffffff" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">8</text>
+<text x="315" y="145" fill="#E69F00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">2.6x</text>
+<rect x="334" y="184" width="30" height="216" fill="#E69F00" rx="2" opacity="0.9"/>
+<text x="349" y="413" fill="#ffffff" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">9</text>
+<text x="349" y="178" fill="#E69F00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">2.3x</text>
+<rect x="368" y="308" width="30" height="92" fill="#444444" rx="2" opacity="0.45"/>
+<text x="383" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">10</text>
+<rect x="402" y="306" width="30" height="94" fill="#444444" rx="2" opacity="0.45"/>
+<text x="417" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">11</text>
+<rect x="436" y="314" width="30" height="86" fill="#444444" rx="2" opacity="0.45"/>
+<text x="451" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">12</text>
+<rect x="470" y="323" width="30" height="77" fill="#444444" rx="2" opacity="0.45"/>
+<text x="485" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">13</text>
+<rect x="504" y="318" width="30" height="82" fill="#444444" rx="2" opacity="0.45"/>
+<text x="519" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">14</text>
+<rect x="538" y="295" width="30" height="105" fill="#444444" rx="2" opacity="0.45"/>
+<text x="553" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">15</text>
+<rect x="572" y="113" width="30" height="287" fill="#E69F00" rx="2" opacity="0.9"/>
+<text x="587" y="413" fill="#ffffff" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">16</text>
+<text x="587" y="107" fill="#E69F00" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">3.0x</text>
+<rect x="606" y="304" width="30" height="96" fill="#444444" rx="2" opacity="0.45"/>
+<text x="621" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">17</text>
+<rect x="640" y="316" width="30" height="84" fill="#444444" rx="2" opacity="0.45"/>
+<text x="655" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">18</text>
+<rect x="674" y="299" width="30" height="101" fill="#444444" rx="2" opacity="0.45"/>
+<text x="689" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">19</text>
+<rect x="708" y="308" width="30" height="92" fill="#444444" rx="2" opacity="0.45"/>
+<text x="723" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">20</text>
+<rect x="742" y="325" width="30" height="75" fill="#444444" rx="2" opacity="0.45"/>
+<text x="757" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">21</text>
+<rect x="776" y="314" width="30" height="86" fill="#444444" rx="2" opacity="0.45"/>
+<text x="791" y="413" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">22</text>
+<text x="440" y="428" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Chromosome</text>
+<text x="18" y="235" fill="#ffffff" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" transform="rotate(-90 18 235)">Relative enrichment</text>
+<line x1="30" y1="470" x2="860" y2="470" stroke="#444444" stroke-width="0.5"/>
+<text x="430" y="488" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">~20% of de novo mutations arise from the mother (vs ~80% paternal). Maternal de novos are not random —</text>
+<text x="430" y="504" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">they cluster in DSB-prone hotspot regions on specific chromosomes.</text>
+<text x="430" y="524" fill="#444444" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Goldmann et al. 2018 Nat Genet doi:10.1038/s41588-018-0071-6  |  Goldmann et al. 2019 TIG doi:10.1016/j.tig.2019.08.005</text>
+</svg>

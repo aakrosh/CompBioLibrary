@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+<rect x="0" y="0" width="960" height="540" fill="#111111" rx="0"/>
+<text x="480" y="28" fill="#ffffff" font-size="15" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">De Novo Mutations and Disease</text>
+<text x="480" y="48" fill="#888888" font-size="11" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Disorders with large mutational targets are common despite low per-gene mutation rates</text>
+<text x="230" y="82" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Mutational Target Size</text>
+<rect x="70" y="100" width="80" height="20" fill="#D55E00" rx="3" opacity="0.8"/>
+<text x="110" y="115" fill="#111111" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">single gene</text>
+<text x="230" y="115" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">rare phenotype</text>
+<text x="230" y="130" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">(one specific mutation needed)</text>
+<line x1="230" y1="140" x2="230" y2="161" stroke="#888888" stroke-width="1.5"/>
+<polygon points="230,165 225,157 235,157" fill="#888888"/>
+<rect x="60" y="175" width="28" height="20" fill="#0072B2" rx="3" opacity="0.75"/>
+<rect x="94" y="175" width="28" height="20" fill="#009E73" rx="3" opacity="0.75"/>
+<rect x="128" y="175" width="28" height="20" fill="#E69F00" rx="3" opacity="0.75"/>
+<rect x="162" y="175" width="28" height="20" fill="#56B4E9" rx="3" opacity="0.75"/>
+<rect x="196" y="175" width="28" height="20" fill="#D55E00" rx="3" opacity="0.75"/>
+<rect x="230" y="175" width="28" height="20" fill="#0072B2" rx="3" opacity="0.75"/>
+<rect x="264" y="175" width="28" height="20" fill="#009E73" rx="3" opacity="0.75"/>
+<rect x="298" y="175" width="28" height="20" fill="#E69F00" rx="3" opacity="0.75"/>
+<rect x="332" y="175" width="28" height="20" fill="#56B4E9" rx="3" opacity="0.75"/>
+<rect x="366" y="175" width="28" height="20" fill="#D55E00" rx="3" opacity="0.75"/>
+<text x="230" y="192" fill="#ffffff" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">many genes</text>
+<text x="60" y="210" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">any of these genes mutated → same phenotype</text>
+<text x="60" y="226" fill="#009E73" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="bold" style="">cumulative target is large → relatively common</text>
+<rect x="460" y="62" width="470" height="440" fill="#1c1c1c" rx="6"/>
+<text x="695" y="82" fill="#ffffff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" style="">Examples</text>
+<line x1="500" y1="95" x2="500" y2="435" stroke="#888888" stroke-width="1"/>
+<line x1="500" y1="435" x2="890" y2="435" stroke="#888888" stroke-width="1"/>
+<text x="695" y="455" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Mutational target size</text>
+<text x="474" y="265" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" transform="rotate(-90 474 265)">De novo fraction</text>
+<circle cx="656" cy="146" r="18" fill="#E69F00" opacity="0.8"/>
+<text x="678" y="146" fill="#E69F00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">ID</text>
+<text x="678" y="157" fill="#E69F00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">(intellectual</text>
+<text x="678" y="168" fill="#E69F00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">disability)</text>
+<circle cx="749" cy="163" r="16" fill="#009E73" opacity="0.8"/>
+<text x="769" y="163" fill="#009E73" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">ASD</text>
+<text x="769" y="174" fill="#009E73" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">(autism)</text>
+<circle cx="687" cy="198" r="15" fill="#56B4E9" opacity="0.8"/>
+<text x="706" y="198" fill="#56B4E9" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">SCZ</text>
+<text x="706" y="209" fill="#56B4E9" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">(schizoph.)</text>
+<circle cx="562" cy="282" r="13" fill="#D55E00" opacity="0.8"/>
+<text x="579" y="282" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">EE</text>
+<text x="579" y="293" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">(epileptic</text>
+<text x="579" y="304" fill="#D55E00" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">enceph.)</text>
+<circle cx="531" cy="401" r="7" fill="#0072B2" opacity="0.8"/>
+<text x="542" y="401" fill="#0072B2" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">CF</text>
+<text x="542" y="412" fill="#0072B2" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">(CFTR)</text>
+<circle cx="531" cy="384" r="7" fill="#0072B2" opacity="0.8"/>
+<text x="542" y="384" fill="#0072B2" font-size="10" font-family="Arial,sans-serif" text-anchor="start" font-weight="normal" style="">DMD</text>
+<text x="695" y="471" fill="#888888" font-size="10" font-family="Arial,sans-serif" text-anchor="middle" font-weight="normal" style="">Bubble size ∝ number of disease-associated genes</text>
+</svg>

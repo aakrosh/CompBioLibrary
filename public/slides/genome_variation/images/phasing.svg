@@ -1,0 +1,64 @@
+<svg viewBox="0 0 810 540" xmlns="http://www.w3.org/2000/svg">
+<rect width="810" height="540" fill="#111111"/>
+<text x="405.0" y="28" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700" font-family="Arial,sans-serif">Phasing</text>
+<text x="405.0" y="50" text-anchor="middle" font-size="11" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Determining which variants co-occur on the same chromosome (haplotype)</text>
+<rect x="50" y="80" width="580" height="20" rx="3" fill="#444444" opacity="1"/>
+<text x="340.0" y="72" text-anchor="middle" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Reference genome</text>
+<line x1="210" y1="80" x2="210" y2="310" stroke="#E69F00" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="210" y="72" text-anchor="middle" font-size="10" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">SNP 1</text>
+<line x1="440" y1="80" x2="440" y2="310" stroke="#E69F00" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="440" y="72" text-anchor="middle" font-size="10" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">SNP 2</text>
+<rect x="80" y="115" width="200" height="17" rx="3" fill="#56B4E9" opacity="0.8"/>
+<polygon points="280,123.5 273,117 273,130" fill="#56B4E9" opacity="0.80"/>
+<rect x="205" y="115" width="11" height="14" rx="1" fill="#56B4E9" opacity="1"/>
+<text x="210" y="126" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="160" y="136" width="310" height="17" rx="3" fill="#56B4E9" opacity="0.8"/>
+<polygon points="470,144.5 463,138 463,151" fill="#56B4E9" opacity="0.80"/>
+<rect x="205" y="136" width="11" height="14" rx="1" fill="#56B4E9" opacity="1"/>
+<text x="210" y="147" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="435" y="136" width="11" height="14" rx="1" fill="#56B4E9" opacity="1"/>
+<text x="440" y="147" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="360" y="157" width="230" height="17" rx="3" fill="#56B4E9" opacity="0.8"/>
+<polygon points="590,165.5 583,159 583,172" fill="#56B4E9" opacity="0.80"/>
+<rect x="435" y="157" width="11" height="14" rx="1" fill="#56B4E9" opacity="1"/>
+<text x="440" y="168" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="90" y="185" width="210" height="17" rx="3" fill="#E69F00" opacity="0.8"/>
+<polygon points="300,193.5 293,187 293,200" fill="#E69F00" opacity="0.80"/>
+<rect x="205" y="185" width="11" height="14" rx="1" fill="#E69F00" opacity="1"/>
+<text x="210" y="196" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="170" y="206" width="320" height="17" rx="3" fill="#E69F00" opacity="0.8"/>
+<polygon points="490,214.5 483,208 483,221" fill="#E69F00" opacity="0.80"/>
+<rect x="205" y="206" width="11" height="14" rx="1" fill="#E69F00" opacity="1"/>
+<text x="210" y="217" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="435" y="206" width="11" height="14" rx="1" fill="#E69F00" opacity="1"/>
+<text x="440" y="217" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<rect x="370" y="227" width="220" height="17" rx="3" fill="#E69F00" opacity="0.8"/>
+<polygon points="590,235.5 583,229 583,242" fill="#E69F00" opacity="0.80"/>
+<rect x="435" y="227" width="11" height="14" rx="1" fill="#E69F00" opacity="1"/>
+<text x="440" y="238" text-anchor="middle" font-size="10" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+<line x1="160" y1="157" x2="470" y2="157" stroke="#56B4E9" stroke-width="1.2"/>
+<line x1="160" y1="153" x2="160" y2="161" stroke="#56B4E9" stroke-width="1.2"/>
+<line x1="470" y1="153" x2="470" y2="161" stroke="#56B4E9" stroke-width="1.2"/>
+<text x="315.0" y="170" text-anchor="middle" font-size="10" fill="#56B4E9" font-weight="normal" font-family="Arial,sans-serif">spans both → establishes phase</text>
+<line x1="170" y1="227" x2="490" y2="227" stroke="#E69F00" stroke-width="1.2"/>
+<line x1="170" y1="223" x2="170" y2="231" stroke="#E69F00" stroke-width="1.2"/>
+<line x1="490" y1="223" x2="490" y2="231" stroke="#E69F00" stroke-width="1.2"/>
+<text x="330.0" y="240" text-anchor="middle" font-size="10" fill="#E69F00" font-weight="normal" font-family="Arial,sans-serif">spans both → establishes phase</text>
+<rect x="660" y="91" width="12" height="12" rx="2" fill="#56B4E9" opacity="0.9"/>
+<text x="676" y="101" text-anchor="start" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Haplotype 1 reads</text>
+<rect x="660" y="113" width="12" height="12" rx="2" fill="#E69F00" opacity="0.9"/>
+<text x="676" y="123" text-anchor="start" font-size="10" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Haplotype 2 reads</text>
+<text x="420.0" y="300" text-anchor="start" font-size="11" fill="#888888" font-weight="normal" font-family="Arial,sans-serif">Resolved haplotypes:</text>
+<rect x="50" y="320" width="580" height="28" rx="4" fill="#56B4E9" opacity="0.18"/>
+<text x="62" y="339" text-anchor="start" font-size="11" fill="#56B4E9" font-weight="600" font-family="Arial,sans-serif">Haplotype 1:</text>
+<rect x="196" y="324" width="28" height="20" rx="3" fill="#56B4E9" opacity="0.9"/>
+<text x="210" y="338" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">A</text>
+<rect x="426" y="324" width="28" height="20" rx="3" fill="#56B4E9" opacity="0.9"/>
+<text x="440" y="338" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">T</text>
+<rect x="50" y="364" width="580" height="28" rx="4" fill="#E69F00" opacity="0.18"/>
+<text x="62" y="383" text-anchor="start" font-size="11" fill="#E69F00" font-weight="600" font-family="Arial,sans-serif">Haplotype 2:</text>
+<rect x="196" y="368" width="28" height="20" rx="3" fill="#E69F00" opacity="0.9"/>
+<text x="210" y="382" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">G</text>
+<rect x="426" y="368" width="28" height="20" rx="3" fill="#E69F00" opacity="0.9"/>
+<text x="440" y="382" text-anchor="middle" font-size="12" fill="#111111" font-weight="700" font-family="Arial,sans-serif">C</text>
+</svg>
